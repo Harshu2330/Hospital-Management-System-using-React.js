@@ -1,0 +1,16 @@
+.why .section-title { text-align: center; }
+.why { padding: 72px 0; background: linear-gradient(180deg, rgba(0,0,0,0.9), rgba(0,0,0,0.94)); border-top: 1px solid rgba(100,255,76,0.1); }
+.why__list { margin: 16px 0 0; display: grid; gap: 12px; padding-left: 0; }
+.why__list li {
+  list-style: none;
+  background: rgba(100,255,76,0.06);
+  border: 1px solid rgba(100,255,76,0.18);
+  padding: 12px 14px;
+  border-radius: 12px;
+  position: relative;
+}
+.why__list li::before {
+  content: '✔';
+  color: #64ff4c;
+  margin-right: 10px;
+}

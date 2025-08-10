@@ -1,0 +1,14 @@
+:root { --green:#64ff4c; }
+.footer { border-top: 1px solid rgba(100,255,76,0.12); background: #050505; }
+.footer__grid { display: grid; grid-template-columns: 1.2fr 1fr 1fr; gap: 24px; padding: 34px 0; }
+.footer__brand { font-weight: 800; font-size: 22px; }
+.footer__brand span { color: var(--green); }
+.footer__links { display: grid; gap: 8px; }
+.footer__links a { color: #dcffd7; }
+.footer__links a:hover { color: #fff; text-decoration: underline; }
+.footer__social { display: flex; gap: 12px; }
+.footer__social a{ width: 34px; height: 34px; display: grid; place-items: center; border: 1px solid rgba(100,255,76,0.2); border-radius: 8px; color: #dcffd7; }
+.footer__social a:hover { background: rgba(100,255,76,0.12); color: #fff; }
+.footer__bottom { border-top: 1px solid rgba(100,255,76,0.1); text-align: center; padding: 12px 0; color: #b6ffb0; }
+
+@media (max-width: 900px){ .footer__grid { grid-template-columns: 1fr; } }

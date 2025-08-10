@@ -1,0 +1,10 @@
+:root { --green:#64ff4c; --gray-900:#0c0c0c; --gray-800:#141414; }
+
+.about { padding: 80px 0; background: linear-gradient(180deg, rgba(0,0,0,0.92), rgba(0,0,0,0.88)); border-top: 1px solid rgba(100,255,76,0.12); }
+.about__grid { display: grid; grid-template-columns: 1.1fr 1fr; gap: 36px; align-items: center; }
+.about__desc { color: #c6ffbf; opacity: 0.9; }
+.about__bullets { margin: 14px 0 0; padding-left: 18px; display: grid; gap: 8px; }
+.about__bullets li { list-style: disc; color: #dcffd7; }
+.about__visual img { width: 100%; height: auto; display: block; border-radius: 14px; border: 1px solid rgba(100,255,76,0.2); box-shadow: 0 10px 32px rgba(0,0,0,0.5); }
+
+@media (max-width: 1000px){ .about__grid { grid-template-columns: 1fr; } }

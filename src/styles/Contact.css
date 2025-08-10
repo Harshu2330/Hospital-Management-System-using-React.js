@@ -1,0 +1,27 @@
+:root { --green:#64ff4c; --gray-800:#141414; }
+
+.contact { padding: 80px 0; background: linear-gradient(180deg, rgba(0,0,0,0.96), rgba(0,0,0,0.9)); border-top: 1px solid rgba(100,255,76,0.12); }
+.contact__grid { display: grid; grid-template-columns: 1fr 1.1fr; gap: 28px; align-items: start; }
+.contact__details { display: grid; gap: 10px; padding-left: 0; margin: 18px 0 0; }
+.contact__details li { list-style: none; display: flex; align-items: center; gap: 10px; color: #dcffd7; }
+
+.contact__form { background: linear-gradient(180deg, rgba(20,20,20,0.9), rgba(10,10,10,0.9)); border: 1px solid rgba(100,255,76,0.15); border-radius: 16px; padding: 18px; }
+.form__row { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+.form__field { display: grid; gap: 8px; }
+.form__field label { font-weight: 600; }
+.form__field input, .form__field textarea {
+  width: 100%;
+  background: #0c0c0c;
+  color: #e7ffe5;
+  border: 1px solid rgba(100,255,76,0.2);
+  border-radius: 10px;
+  padding: 12px 12px;
+  outline: none;
+  transition: border-color .2s ease, box-shadow .2s ease;
+}
+.form__field input:focus, .form__field textarea:focus { border-color: rgba(100,255,76,0.45); box-shadow: 0 0 0 4px rgba(100,255,76,0.1); }
+
+@media (max-width: 900px){
+  .contact__grid { grid-template-columns: 1fr; }
+  .form__row { grid-template-columns: 1fr; }
+}
