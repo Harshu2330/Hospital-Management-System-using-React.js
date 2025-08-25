@@ -29,6 +29,7 @@ const Navbar = () => {
           <a href="#about" onClick={closeMobile}>About</a>
           <a href="#whyus" onClick={closeMobile}>Why Us</a>
           <a href="#contact" onClick={closeMobile}>Contact</a>
+          <a onClick={() => { closeMobile(); navigate('/signup'); }}>Signup</a>
         </nav>
 
         <div className="navbar__actions">
